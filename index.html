@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Using AI Responsibly</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --lab-teal: #069494; --lab-teal-light: #e6f7f7; --lab-black: #1a1a1a; --lab-white: #ffffff;
+  --lab-grey-mid: #555555; --lab-grey-light: #f5f5f5; --lab-grey-border: #e0e0e0;
+  --lab-footer-bg: #1a1a1a; --lab-footer-text: #cccccc;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'DM Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 1rem; line-height: 1.65; color: var(--lab-black); background: var(--lab-grey-light); }
+a { color: var(--lab-teal); }
+a:hover { text-decoration: none; }
+:focus-visible { outline: 3px solid var(--lab-black); outline-offset: 2px; }
+.site-nav { background: var(--lab-white); border-bottom: 1px solid var(--lab-grey-border); }
+.site-nav .site-nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 8px; display: flex; flex-wrap: wrap; justify-content: center; }
+.site-nav a { color: var(--lab-grey-mid); font-size: 0.875rem; font-weight: 700; padding: 10px 16px; text-decoration: none; }
+.site-nav a:hover { color: var(--lab-black); }
+.site-nav a.current { background: var(--lab-teal); color: var(--lab-white); }
+.hero { background: var(--lab-teal); color: var(--lab-white); padding: 64px 24px; text-align: center; }
+.hero h1 { font-size: 2.5rem; font-weight: 700; line-height: 1.2; margin-bottom: 14px; }
+.hero .lede { max-width: 720px; margin: 0 auto 20px; font-size: 1.0625rem; }
+.hero .credit { font-size: 0.875rem; }
+.hero .credit a { color: var(--lab-white); }
+footer.site-footer { background: var(--lab-footer-bg); color: var(--lab-footer-text); padding: 32px 24px; font-size: 0.875rem; text-align: center; }
+footer.site-footer a { color: var(--lab-white); }
+footer.site-footer p + p { margin-top: 6px; }
+@media (max-width: 768px) { .hero { padding: 40px 20px; } .hero h1 { font-size: 1.875rem; } }
+.container { max-width: 1200px; margin: 0 auto; padding: 64px 24px 80px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+a.card { display: flex; flex-direction: column; background: var(--lab-white); border: 1px solid var(--lab-grey-border); border-top: 4px solid var(--lab-teal); padding: 24px; color: var(--lab-black); text-decoration: none; }
+a.card:hover { border-color: var(--lab-teal); }
+a.card h2 { font-size: 1.25rem; margin-bottom: 8px; }
+a.card p { color: var(--lab-grey-mid); margin-bottom: 16px; }
+a.card .go { font-size: 0.875rem; font-weight: 700; color: var(--lab-teal); margin-top: auto; }
+.note { background: var(--lab-teal-light); border-left: 4px solid var(--lab-teal); padding: 20px 24px; margin-top: 32px; }
+.note h2 { font-size: 1.125rem; margin-bottom: 6px; }
+@media (max-width: 900px) { .grid { grid-template-columns: 1fr; } .container { padding: 40px 20px 60px; } }
+</style>
+</head>
+<body>
+
+<nav class="site-nav" aria-label="Site">
+  <div class="site-nav-inner">
+    <a href="index.html" class="current" aria-current="page">Using AI Responsibly</a>
+    <a href="traffic-lights.html">AI Traffic Lights</a>
+    <a href="writing-spectrum.html">Spectrum of Writing</a>
+    <a href="report-ai-use.html">Report Your AI Use</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <h1>Using AI Responsibly</h1>
+  <p class="lede">Find out what your assignment allows, where the line is between your writing and AI writing, and how to report your AI use.</p>
+  <p class="credit">Designed by <a href="https://www.linkedin.com/in/hagu1/" target="_blank" rel="noopener">Hamid Guedra</a> (Language Centre, <a href="https://lab.fi/en" target="_blank" rel="noopener">LAB University of Applied Sciences</a> / <a href="https://www.lut.fi/en" target="_blank" rel="noopener">LUT University</a>)</p>
+</header>
+
+<main class="container">
+  <div class="grid">
+    <a class="card" href="traffic-lights.html">
+      <h2>AI Traffic Lights</h2>
+      <p>Four labels that show whether AI is prohibited, reported, allowed or required in an assignment.</p>
+      <span class="go">Open AI Traffic Lights &rarr;</span>
+    </a>
+    <a class="card" href="writing-spectrum.html">
+      <h2>Spectrum of Writing</h2>
+      <p>Five levels from human-only to AI-only writing, and ten scenarios to test your judgement.</p>
+      <span class="go">Open Spectrum of Writing &rarr;</span>
+    </a>
+    <a class="card" href="report-ai-use.html">
+      <h2>Report Your AI Use</h2>
+      <p>Why transparency matters, what to report, and the form to use.</p>
+      <span class="go">Open Report Your AI Use &rarr;</span>
+    </a>
+  </div>
+  <div class="note">
+    <h2>The colours mean different things on the two pages</h2>
+    <p>In the AI Traffic Lights, the colour shows what your teacher allows in an assignment. In the Spectrum of Writing, the colour shows how much of a text was written by AI. Always follow the instructions for your assignment first.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <p>Designed by <a href="https://www.linkedin.com/in/hagu1/" target="_blank" rel="noopener">Hamid Guedra</a> (Language Centre, <a href="https://lab.fi/en" target="_blank" rel="noopener">LAB University of Applied Sciences</a> / <a href="https://www.lut.fi/en" target="_blank" rel="noopener">LUT University</a>)</p>
+  <p>Created with Claude Opus 5.6.</p>
+</footer>
+
+</body>
+</html>
