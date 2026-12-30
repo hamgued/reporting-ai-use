@@ -203,7 +203,7 @@ footer.site-footer p + p { margin-top: 6px; }
 const spectrumLevels = [
   {
     id: 1, label: "100% Human Only", colorVar: "--green", lightVar: "--green-light",
-    definition: "Written by the author with no significant use of AI (except basic proofreading).",
+    definition: "Written by the author with no significant use of AI (except perhaps basic proofreading).",
     context: "Exam answers, reflective journals, personal letters",
     universityStatus: "Highly Recommended",
     examplePrompt: "Proofread for spelling, punctuation, and grammar. List errors using bullet points. Respect authorial voice. Do not rewrite."
@@ -331,7 +331,7 @@ function renderDetail() {
     + '</div>'
     + '<div class="detail-section"><h4>Definition</h4><p class="definition-text">' + level.definition + '</p></div>'
     + (level.warning ? '<div class="warning-box">' + level.warning + '</div>' : '')
-    + '<div class="detail-section"><h4>Where you might see this</h4><p>' + level.context + '</p></div>'
+    + '<div class="detail-section"><h4>For example:</h4><p>' + level.context + '</p></div>'
     + '<div class="prompt-box"><h4>Example AI Prompt</h4><p>"' + level.examplePrompt + '"</p></div>';
 }
 
