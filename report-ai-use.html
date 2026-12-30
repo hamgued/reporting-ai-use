@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Report Your AI Use</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --lab-teal: #069494; --lab-teal-light: #e6f7f7; --lab-black: #1a1a1a; --lab-white: #ffffff;
+  --lab-grey-mid: #555555; --lab-grey-light: #f5f5f5; --lab-grey-border: #e0e0e0;
+  --lab-footer-bg: #1a1a1a; --lab-footer-text: #cccccc;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'DM Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 1rem; line-height: 1.65; color: var(--lab-black); background: var(--lab-grey-light); }
+a { color: var(--lab-teal); }
+a:hover { text-decoration: none; }
+:focus-visible { outline: 3px solid var(--lab-black); outline-offset: 2px; }
+.site-nav { background: var(--lab-white); border-bottom: 1px solid var(--lab-grey-border); }
+.site-nav .site-nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 8px; display: flex; flex-wrap: wrap; justify-content: center; }
+.site-nav a { color: var(--lab-grey-mid); font-size: 0.875rem; font-weight: 700; padding: 10px 16px; text-decoration: none; }
+.site-nav a:hover { color: var(--lab-black); }
+.site-nav a.current { background: var(--lab-teal); color: var(--lab-white); }
+.hero { background: var(--lab-teal); color: var(--lab-white); padding: 64px 24px; text-align: center; }
+.hero h1 { font-size: 2.5rem; font-weight: 700; line-height: 1.2; margin-bottom: 14px; }
+.hero .lede { max-width: 720px; margin: 0 auto 20px; font-size: 1.0625rem; }
+.hero .credit { font-size: 0.875rem; }
+.hero .credit a { color: var(--lab-white); }
+footer.site-footer { background: var(--lab-footer-bg); color: var(--lab-footer-text); padding: 32px 24px; font-size: 0.875rem; text-align: center; }
+footer.site-footer a { color: var(--lab-white); }
+footer.site-footer p + p { margin-top: 6px; }
+@media (max-width: 768px) { .hero { padding: 40px 20px; } .hero h1 { font-size: 1.875rem; } }
+.container { max-width: 860px; margin: 0 auto; padding: 56px 24px 72px; }
+h2 { font-size: 1.75rem; line-height: 1.25; margin: 40px 0 12px; }
+.container > h2:first-child { margin-top: 0; }
+p + p, ul + p { margin-top: 12px; }
+ul { padding-left: 22px; margin-top: 12px; }
+li + li { margin-top: 8px; }
+.form-card { background: var(--lab-white); border: 1px solid var(--lab-grey-border); border-top: 4px solid var(--lab-teal); padding: 28px; margin-top: 40px; }
+.form-card h2 { margin: 0 0 8px; }
+.btn { display: inline-block; background: var(--lab-teal); color: var(--lab-white); font-weight: 700; padding: 12px 24px; margin-top: 20px; text-decoration: none; }
+.btn:hover { background: var(--lab-black); }
+table { width: 100%; border-collapse: collapse; background: var(--lab-white); margin-top: 16px; }
+th, td { border: 1px solid var(--lab-grey-border); padding: 12px 14px; text-align: left; vertical-align: top; }
+th { background: var(--lab-teal); color: var(--lab-white); }
+.sw { display: inline-block; width: 14px; height: 14px; margin-right: 8px; vertical-align: -1px; }
+.note { background: var(--lab-teal-light); border-left: 4px solid var(--lab-teal); padding: 16px 20px; margin-top: 24px; }
+.refs { font-size: 0.875rem; color: var(--lab-grey-mid); margin-top: 40px; border-top: 1px solid var(--lab-grey-border); padding-top: 16px; }
+@media (max-width: 600px) { .container { padding: 40px 20px 56px; } .form-card { padding: 20px; } th, td { padding: 10px; } }
+</style>
+</head>
+<body>
+
+<nav class="site-nav" aria-label="Site">
+  <div class="site-nav-inner">
+    <a href="index.html">Using AI Responsibly</a>
+    <a href="traffic-lights.html">AI Traffic Lights</a>
+    <a href="writing-spectrum.html">Spectrum of Writing</a>
+    <a href="report-ai-use.html" class="current" aria-current="page">Report Your AI Use</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <h1>Report Your AI Use</h1>
+  <p class="lede">Be open about how you used AI. It takes a few minutes and protects you and your work.</p>
+  <p class="credit">Designed by <a href="https://www.linkedin.com/in/hagu1/" target="_blank" rel="noopener">Hamid Guedra</a> (Language Centre, <a href="https://lab.fi/en" target="_blank" rel="noopener">LAB University of Applied Sciences</a> / <a href="https://www.lut.fi/en" target="_blank" rel="noopener">LUT University</a>)</p>
+</header>
+
+<main class="container">
+  <h2>Why transparency matters</h2>
+  <p>Transparency means telling your teacher and readers which AI tools you used and what you used them for.</p>
+  <ul>
+    <li><strong>It makes assessment fair.</strong> Your teacher can see which ideas and words are yours.</li>
+    <li><strong>It builds trust.</strong> AI tools make mistakes and can be biased. Readers can judge your work better when they know how it was made.</li>
+    <li><strong>It protects you.</strong> Hiding AI use, or using AI against the instructions, may be treated as academic misconduct.</li>
+    <li><strong>It helps you learn.</strong> Describing how you used AI makes you think about what you did yourself.</li>
+  </ul>
+  <div class="note"><p>You are responsible for everything you submit, including any errors made by AI.</p></div>
+
+  <div class="form-card">
+    <h2>The form</h2>
+    <p>List the tools you used, tick what you used them for, and add any other uses. Submit the form with your assignment.</p>
+    <a class="btn" href="https://drive.google.com/file/d/1R-J6iCbNQPf3guFyK7FrNQ0vUfzR4Skc/view" target="_blank" rel="noopener">AI use report template</a>
+  </div>
+
+  <h2>When to report</h2>
+  <p>Check the <a href="traffic-lights.html">AI Traffic Light</a> in your assignment.</p>
+  <table>
+    <tr><th scope="col">Label</th><th scope="col">Do you need to report?</th></tr>
+    <tr><td><span class="sw" style="background:#e10e49"></span><strong>Red:</strong> prohibited</td><td>No. You may use AI to prepare, but not to create the work you submit.</td></tr>
+    <tr><td><span class="sw" style="background:#f07d1f"></span><strong>Orange:</strong> reported</td><td><strong>Yes</strong>, if you use AI.</td></tr>
+    <tr><td><span class="sw" style="background:#43995f"></span><strong>Green:</strong> allowed</td><td>No, but you may.</td></tr>
+    <tr><td><span class="sw" style="background:#3f6ab8"></span><strong>Blue:</strong> required</td><td><strong>Yes.</strong> You must use AI and report it.</td></tr>
+  </table>
+
+  <h2>What to report</h2>
+  <ul>
+    <li><strong>Which</strong> AI tools you used</li>
+    <li><strong>What</strong> you used them for</li>
+    <li><strong>How</strong> you used them</li>
+  </ul>
+  <p>Your description must match what you actually did. If you cite AI as a source, save the original material so that you can show it later.</p>
+
+  <h2>Read more</h2>
+  <p><a href="https://elab.lab.fi/en/completing-studies/rules-and-regulations/ai-based-tools-policies" target="_blank" rel="noopener">LAB AI-based tools policies</a> &middot; <a href="https://elut.lut.fi/en/completing-studies/rules-and-regulations/ai-based-tools-policies" target="_blank" rel="noopener">LUT AI-based tools policies</a></p>
+
+  <div class="refs">
+    <p>Sources: Arene. 2026. Arene's recommendations on the use of artificial intelligence for universities of applied sciences &ndash; The Traffic Light Model. <a href="https://arene.fi/wp-content/uploads/2026/05/AI_The-Traffic-Light-Model_Arene.pdf" target="_blank" rel="noopener">Retrieved from arene.fi</a>. LAB AI-based tools policies (linked above). LAB Degree Regulations, Section 32, and LUT Degree Regulations, Section 35, as quoted in the AI use report template.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <p>Designed by <a href="https://www.linkedin.com/in/hagu1/" target="_blank" rel="noopener">Hamid Guedra</a> (Language Centre, <a href="https://lab.fi/en" target="_blank" rel="noopener">LAB University of Applied Sciences</a> / <a href="https://www.lut.fi/en" target="_blank" rel="noopener">LUT University</a>)</p>
+  <p>Created with Claude Opus 5.6.</p>
+</footer>
+
+</body>
+</html>
